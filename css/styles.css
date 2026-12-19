@@ -1,8 +1,93 @@
+@font-face {
+  font-family: 'Inter';
+  src: local('Inter'), url('/assets/fonts/Inter-VariableFont_slnt\,wght.ttf');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+a {
+  text-decoration: none;
+}
+
+main {
+  margin-bottom: 1rem;
+}
+
+body {
+  background-color: #141414;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+h2 {
+  font-weight: 500;
+}
+
+.card {
+  background-color: #1F1F1F;
+  border-radius: 8px;
+  box-shadow: 0px 0px 2px #333;
+  color: #fefefe;
+  margin: 0 auto;
+  width: 22rem;
+  padding: 1rem 1.25rem;
+  text-align: center;
+}
+
+.card img {
+  border-radius: 50%;
+  width: 6rem;
+}
+
+.card-avatar-info {
+  margin-bottom: 1.75rem;
+}
+
+.card-avatar-info h2 {
+  margin-bottom: 0.5rem;
+}
+
+.avatar-location {
+  color: #A2C257;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-top: 0;
+}
+
+.avatar-social-links a {
+  background-color: #333;
+  border-radius: 4px;
+  color: #EAEAEA;
+  cursor: pointer;
+  display: block;
+  font-size: 0.80rem;
+  font-weight: bold;
+  margin: 1rem;
+  padding: 1rem;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.avatar-social-links a:hover {
+  background-color: #A2C257;
+}
+
+.tagline {
+  color: #CBCBCB;
+  font-size: 0.80rem;
+  margin-bottom: 1.5rem;
+}
+
 .attribution {
+  color: #fefefe;
   font-size: 0.6875rem;
   text-align: center;
 }
 
 .attribution a {
-  color: hsl(228, 45%, 44%);
+  color: #A2C257;
 }
